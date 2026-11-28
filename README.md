@@ -1,7 +1,8 @@
 # Radio Map
 Application web et modulaire permettant de rechercher, localiser et écouter des stations de radio du monde entier en direct, avec sauvegarde des favoris en JSON.
 
-## Démo en ligne
+## Déploiement en ligne — Hugging Face Spaces
+Le site est déployé et hébergé publiquement sur Hugging Face Spaces :
 https://nadd999-radio-map.static.hf.space
 
 ## API utilisée
